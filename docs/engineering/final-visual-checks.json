@@ -1,0 +1,38 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "violations": 0,
+    "overflow": false
+  },
+  {
+    "route": "/games/stillness-below/",
+    "width": 390,
+    "violations": 0,
+    "overflow": false
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "violations": 0,
+    "overflow": false
+  },
+  {
+    "route": "/games/stillness-below/",
+    "width": 768,
+    "violations": 0,
+    "overflow": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "violations": 0,
+    "overflow": false
+  },
+  {
+    "route": "/games/stillness-below/",
+    "width": 1440,
+    "violations": 0,
+    "overflow": false
+  }
+]
