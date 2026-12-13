@@ -45,4 +45,4 @@ Before a media-complete launch, supply the approved imagery/trailer/Steam URL an
 
 ## Handoff
 
-Run `pnpm preview` to view the static build at http://127.0.0.1:3001. Read [deployment](engineering/deployment.md) for the preserved GitHub Pages process, [architecture](engineering/architecture.md) for content maintenance, and [information architecture](design/information-architecture.md) for route preservation. The feature branch is ready for local code/content review; remote review and publication are separate actions.
+Run `pnpm preview` to view the static build at http://127.0.0.1:3001. Read [deployment](engineering/deployment.md) for the preserved GitHub Pages process, [architecture](engineering/architecture.md) for content maintenance, and [information architecture](design/information-architecture.md) for route preservation. The implementation is committed locally on the feature branch and ready for code/content review; remote review and publication are separate actions.
