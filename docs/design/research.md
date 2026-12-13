@@ -1,5 +1,7 @@
 # Research — 13 December 2026
 
+> Revision status: the first visual direction was rejected. See [revision plan](revision-plan.md) and [rendered colour/type study](revision-study.html) for the replacement direction.
+
 ## Method and evidence
 
 Opened the actual pages below using web extraction, not just search snippets. Browser visual review: official Stillness Below itch.io page, Cyberpunk website, Remedy landing view, Supergiant and rose-engine. Saved reference screenshots: `../screenshots/reference-supergiant-desktop.jpg` and `../screenshots/reference-rose-engine-desktop.jpg`. These names describe the intended capture; the research browser kept its default ~723px viewport, so they are not desktop breakpoint evidence. The baseline and redesign screenshots use explicit dimensions.

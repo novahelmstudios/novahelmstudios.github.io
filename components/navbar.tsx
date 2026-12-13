@@ -73,11 +73,6 @@ export default function Navbar() {
           <span className="status">
             <i /> INDEPENDENT GAME STUDIO
           </span>
-          <p>
-            Built in Pakistan.
-            <br />
-            Made to be explored.
-          </p>
           <Link href="/press/">
             PRESS RESOURCES <span aria-hidden="true">↗</span>
           </Link>

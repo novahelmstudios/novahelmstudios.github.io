@@ -36,7 +36,7 @@ export default function Contact() {
             ))}
           </div>
           <p className="small-note">
-            Based in Pakistan. Creating independently.
+            NovaHelm Studios. Independent game development.
           </p>
         </div>
       </section>

@@ -1,0 +1,661 @@
+[
+  {
+    "name": "novahelm-current",
+    "width": 1440,
+    "title": "Independent worlds. Unforgettable experiences.",
+    "url": "http://127.0.0.1:3001/",
+    "body": {
+      "text": "Skip to contentINDEPENDENT WORLDS. LASTING IMPRESSIONS.LET’S TALK ↗MENU +EXPLORE NOVAHELM ⌁01Home↗02",
+      "font": "Inter, Arial, sans-serif",
+      "size": "15px",
+      "weight": "400",
+      "color": "rgb(237, 241, 233)",
+      "background": "rgb(9, 13, 14)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Independentworlds.Unforgettableexperiences.",
+        "font": "Inter, Arial, sans-serif",
+        "size": "66.96px",
+        "weight": "500",
+        "color": "rgb(237, 241, 233)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "-4.3524px"
+      },
+      {
+        "text": "Stories you step into.Places that stay with you.",
+        "font": "Inter, Arial, sans-serif",
+        "size": "43.2px",
+        "weight": "500",
+        "color": "rgb(237, 241, 233)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "-1.944px"
+      }
+    ],
+    "navigation": [
+      {
+        "text": "01Home↗",
+        "font": "Inter, Arial, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "color": "rgb(9, 32, 25)",
+        "background": "rgb(140, 228, 204)",
+        "tracking": "normal"
+      },
+      {
+        "text": "02Games↗",
+        "font": "Inter, Arial, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "color": "rgb(164, 178, 171)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "03Studio↗",
+        "font": "Inter, Arial, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "color": "rgb(164, 178, 171)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "04Media↗",
+        "font": "Inter, Arial, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "color": "rgb(164, 178, 171)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "05Contact↗",
+        "font": "Inter, Arial, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "color": "rgb(164, 178, 171)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      }
+    ],
+    "overflow": false,
+    "images": [],
+    "controls": []
+  },
+  {
+    "name": "novahelm-current",
+    "width": 390,
+    "title": "Independent worlds. Unforgettable experiences.",
+    "url": "http://127.0.0.1:3001/",
+    "body": {
+      "text": "Skip to contentINDEPENDENT WORLDS. LASTING IMPRESSIONS.LET’S TALK ↗MENU +EXPLORE NOVAHELM ⌁01Home↗02",
+      "font": "Inter, Arial, sans-serif",
+      "size": "15px",
+      "weight": "400",
+      "color": "rgb(237, 241, 233)",
+      "background": "rgb(9, 13, 14)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Independentworlds.Unforgettableexperiences.",
+        "font": "Inter, Arial, sans-serif",
+        "size": "45px",
+        "weight": "500",
+        "color": "rgb(237, 241, 233)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "-2.925px"
+      },
+      {
+        "text": "Stories you step into.Places that stay with you.",
+        "font": "Inter, Arial, sans-serif",
+        "size": "32px",
+        "weight": "500",
+        "color": "rgb(237, 241, 233)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "-1.44px"
+      }
+    ],
+    "navigation": [],
+    "overflow": false,
+    "images": [],
+    "controls": [
+      {
+        "name": "MENU +",
+        "expanded": "false"
+      }
+    ]
+  },
+  {
+    "name": "rose-engine",
+    "width": 1440,
+    "title": "games by rose-engine",
+    "url": "https://rose-engine.org/",
+    "body": {
+      "text": "A B O U T\nS I G N A L I S\n\nS I G N A L I S     P R E S S K I T\nR O S E - E N G I N E     P R E S S K",
+      "font": "Raleway, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "color": "rgb(166, 166, 166)",
+      "background": "rgb(255, 255, 255)",
+      "tracking": "normal"
+    },
+    "headings": [],
+    "navigation": [],
+    "overflow": false,
+    "images": [
+      {
+        "alt": "",
+        "width": 130,
+        "loaded": true
+      }
+    ],
+    "controls": []
+  },
+  {
+    "name": "rose-engine",
+    "width": 390,
+    "title": "games by rose-engine",
+    "url": "https://rose-engine.org/",
+    "body": {
+      "text": "A B O U T\nS I G N A L I S\n\nS I G N A L I S     P R E S S K I T\nR O S E - E N G I N E     P R E S S K",
+      "font": "Raleway, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "color": "rgb(166, 166, 166)",
+      "background": "rgb(255, 255, 255)",
+      "tracking": "normal"
+    },
+    "headings": [],
+    "navigation": [],
+    "overflow": false,
+    "images": [
+      {
+        "alt": "",
+        "width": 130,
+        "loaded": true
+      }
+    ],
+    "controls": []
+  },
+  {
+    "name": "wrong-organ",
+    "width": 1440,
+    "title": "Wrong Organ | game developer",
+    "url": "https://www.wrongorgan.com/",
+    "body": {
+      "text": "const div = document.createElement('div')\n    div.style.overflowY = 'scroll'\n    div.style.width = '",
+      "font": "Arial, Helvetica, sans-serif",
+      "size": "10px",
+      "weight": "400",
+      "color": "rgb(0, 0, 0)",
+      "background": "rgba(0, 0, 0, 0)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Independent game studio based in Stockholm, Sweden",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "21px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "\"make game, die young\"",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "46px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Carcass Clad is a three person co-op game from the creators of MOUTHWASHING. Damaged, alone, and alm",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "22px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Mouthwashing is a first-person horror game following the dying crew of a shipwrecked space freighter",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "22px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Our other games:",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "46px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "How Fish Is Made",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "30px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      }
+    ],
+    "navigation": [],
+    "overflow": false,
+    "images": [
+      {
+        "alt": "Picture of the Wrong Organ mascot, Worba",
+        "width": 312,
+        "loaded": true
+      },
+      {
+        "alt": "Background Carcass Clad 1.png",
+        "width": 1440,
+        "loaded": true
+      },
+      {
+        "alt": "Background.png",
+        "width": 1440,
+        "loaded": true
+      },
+      {
+        "alt": "The logo for the game How Fish Is Made",
+        "width": 196,
+        "loaded": true
+      }
+    ],
+    "controls": []
+  },
+  {
+    "name": "wrong-organ",
+    "width": 390,
+    "title": "Wrong Organ | game developer",
+    "url": "https://www.wrongorgan.com/",
+    "body": {
+      "text": "const div = document.createElement('div')\n    div.style.overflowY = 'scroll'\n    div.style.width = '",
+      "font": "Arial, Helvetica, sans-serif",
+      "size": "10px",
+      "weight": "400",
+      "color": "rgb(0, 0, 0)",
+      "background": "rgba(0, 0, 0, 0)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Independent game studio based in Stockholm, Sweden",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "21px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "\"make game, die young\"",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "46px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Carcass Clad is a three person co-op game from the creators of MOUTHWASHING. Damaged, alone, and alm",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "22px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Mouthwashing is a first-person horror game following the dying crew of a shipwrecked space freighter",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "22px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Our other games:",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "46px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "How Fish Is Made",
+        "font": "helvetica-w01-bold, sans-serif",
+        "size": "30px",
+        "weight": "400",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      }
+    ],
+    "navigation": [],
+    "overflow": true,
+    "images": [
+      {
+        "alt": "Picture of the Wrong Organ mascot, Worba",
+        "width": 312,
+        "loaded": true
+      },
+      {
+        "alt": "Background Carcass Clad 1.png",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "Background.png",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "The logo for the game How Fish Is Made",
+        "width": 196,
+        "loaded": true
+      }
+    ],
+    "controls": []
+  },
+  {
+    "name": "remedy",
+    "width": 1440,
+    "title": "Remedy Entertainment",
+    "url": "https://www.remedygames.com/",
+    "body": {
+      "text": "html { font-size: calc(0.10000000000000009rem + 1vw); }\n  @media screen and (max-width:2240px) { htm",
+      "font": "neue-haas-grotesk-text, sans-serif",
+      "size": "18px",
+      "weight": "400",
+      "color": "rgba(255, 255, 255, 0.85)",
+      "background": "rgb(0, 0, 0)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Latest news",
+        "font": "neue-haas-grotesk-text, sans-serif",
+        "size": "18px",
+        "weight": "700",
+        "color": "rgb(232, 56, 59)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "0.36px"
+      },
+      {
+        "text": "Our games",
+        "font": "neue-haas-grotesk-text, sans-serif",
+        "size": "18px",
+        "weight": "700",
+        "color": "rgb(232, 56, 59)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "0.36px"
+      },
+      {
+        "text": "Join us",
+        "font": "neue-haas-grotesk-text, sans-serif",
+        "size": "18px",
+        "weight": "700",
+        "color": "rgb(232, 56, 59)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "0.36px"
+      }
+    ],
+    "navigation": [],
+    "overflow": false,
+    "images": [
+      {
+        "alt": "",
+        "width": 417,
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 331,
+        "loaded": false
+      }
+    ],
+    "controls": []
+  },
+  {
+    "name": "remedy",
+    "width": 390,
+    "title": "Remedy Entertainment",
+    "url": "https://www.remedygames.com/",
+    "body": {
+      "text": "html { font-size: calc(0.10000000000000009rem + 1vw); }\n  @media screen and (max-width:2240px) { htm",
+      "font": "neue-haas-grotesk-text, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgba(255, 255, 255, 0.85)",
+      "background": "rgb(0, 0, 0)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Latest news",
+        "font": "neue-haas-grotesk-text, sans-serif",
+        "size": "18px",
+        "weight": "700",
+        "color": "rgb(232, 56, 59)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "0.36px"
+      },
+      {
+        "text": "Our games",
+        "font": "neue-haas-grotesk-text, sans-serif",
+        "size": "18px",
+        "weight": "700",
+        "color": "rgb(232, 56, 59)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "0.36px"
+      },
+      {
+        "text": "Join us",
+        "font": "neue-haas-grotesk-text, sans-serif",
+        "size": "18px",
+        "weight": "700",
+        "color": "rgb(232, 56, 59)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "0.36px"
+      }
+    ],
+    "navigation": [],
+    "overflow": false,
+    "images": [
+      {
+        "alt": "",
+        "width": 339,
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "width": 339,
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "width": 339,
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "width": 223,
+        "loaded": true
+      }
+    ],
+    "controls": []
+  },
+  {
+    "name": "cyberpunk",
+    "width": 1440,
+    "title": "Home of the Cyberpunk 2077 universe — games, anime & more",
+    "url": "https://www.cyberpunk.net/us/en/",
+    "body": {
+      "text": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-MB323TS\"\n    height=\"0\" width=\"0\" style",
+      "font": "BlenderProBook, sans-serif",
+      "size": "16px",
+      "weight": "300",
+      "color": "rgb(0, 0, 0)",
+      "background": "rgb(0, 0, 0)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Get the Ultimate Cyberpunk 2077 Experience",
+        "font": "Refinery-25, sans-serif",
+        "size": "88px",
+        "weight": "600",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Welcome to the dark future",
+        "font": "Refinery-25, sans-serif",
+        "size": "44px",
+        "weight": "700",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Sign up for the official Cyberpunk 2077 newsletter!",
+        "font": "BlenderProBold, sans-serif",
+        "size": "32px",
+        "weight": "700",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      }
+    ],
+    "navigation": [],
+    "overflow": false,
+    "images": [
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      }
+    ],
+    "controls": [
+      {
+        "name": "SUBMIT",
+        "expanded": null
+      }
+    ]
+  },
+  {
+    "name": "cyberpunk",
+    "width": 390,
+    "title": "Home of the Cyberpunk 2077 universe — games, anime & more",
+    "url": "https://www.cyberpunk.net/us/en/",
+    "body": {
+      "text": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-MB323TS\"\n    height=\"0\" width=\"0\" style",
+      "font": "BlenderProBook, sans-serif",
+      "size": "16px",
+      "weight": "300",
+      "color": "rgb(0, 0, 0)",
+      "background": "rgb(0, 0, 0)",
+      "tracking": "normal"
+    },
+    "headings": [
+      {
+        "text": "Get the Ultimate Cyberpunk 2077 Experience",
+        "font": "Refinery-25, sans-serif",
+        "size": "32px",
+        "weight": "600",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Welcome to the dark future",
+        "font": "Refinery-25, sans-serif",
+        "size": "32px",
+        "weight": "700",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      },
+      {
+        "text": "Sign up for the official Cyberpunk 2077 newsletter!",
+        "font": "BlenderProBold, sans-serif",
+        "size": "32px",
+        "weight": "700",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "tracking": "normal"
+      }
+    ],
+    "navigation": [],
+    "overflow": false,
+    "images": [
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "width": 0,
+        "loaded": false
+      }
+    ],
+    "controls": [
+      {
+        "name": "SUBMIT",
+        "expanded": null
+      }
+    ]
+  }
+]

@@ -13,7 +13,6 @@ export default function Footer() {
         <Link href="/news/">Updates</Link>
         <Link href="/privacy/">Privacy</Link>
       </div>
-      <span className="footer-location">PAKISTAN / INDEPENDENT</span>
     </footer>
   );
 }

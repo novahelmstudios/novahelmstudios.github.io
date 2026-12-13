@@ -1,5 +1,7 @@
 # NovaHelm Studios website redesign
 
+> Design feedback: the first theme was rejected as too AI-like. Location branding has been removed. A new [research-backed revision plan](design/revision-plan.md) and [colour/type study](design/revision-study.html) now supersede the first creative direction. The new theme is proposed, not yet implemented.
+
 Implemented in a separate clone of the supplied website repository, on `feature/studio-website-redesign`. The original shared Unreal/Diversion project was not edited. Website version control remains Git, as in the supplied GitHub repository; it was not imported into Diversion. No push, merge, live publication, or DNS change has been performed.
 
 ## Before and after

@@ -35,8 +35,8 @@ export default function Home() {
             experiences<span className="accent">.</span>
           </h1>
           <p className="hero-description">
-            We’re NovaHelm Studios. An independent team in Pakistan crafting
-            atmospheric, narrative-driven games.
+            We’re NovaHelm Studios. An independent team creating atmospheric,
+            narrative-driven games.
           </p>
           <Link href="/studio/" className="text-link">
             MEET THE STUDIO <span aria-hidden="true">↗</span>

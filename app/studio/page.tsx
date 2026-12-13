@@ -15,7 +15,7 @@ export default function Studio() {
         worth exploring.
       </SectionHeading>
       <div className="studio-banner">
-        <span className="eyebrow">PAKISTAN / INDEPENDENT DEVELOPMENT</span>
+        <span className="eyebrow">INDEPENDENT GAME DEVELOPMENT</span>
         <span className="studio-wordmark">
           NOVA
           <br />

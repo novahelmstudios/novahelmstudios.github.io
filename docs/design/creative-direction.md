@@ -1,5 +1,7 @@
 # NovaHelm Interface
 
+> Revision status: the first visual direction was rejected. See [revision plan](revision-plan.md) and [rendered colour/type study](revision-study.html) for the replacement direction.
+
 Three directions were compared:
 
 | Direction | Identity | Usability | Cost / maintainability |
