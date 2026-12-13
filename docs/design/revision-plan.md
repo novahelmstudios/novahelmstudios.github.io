@@ -1,3 +1,5 @@
+> Superseded: the user rejected this proposal and explicitly selected the Cyberpunk 2077 in-game menu. See [implemented direction](creative-direction.md) and [current tokens](design-system.md).
+
 # NovaHelm revision — research and implementation plan
 
 Status: proposed replacement for the first design direction. The user rejected the current visual treatment as too AI-like. Location branding has been removed from the implemented interface; the palette/type/layout changes below are a plan, not an applied redesign.

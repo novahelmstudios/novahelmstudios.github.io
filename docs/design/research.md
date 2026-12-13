@@ -1,6 +1,6 @@
 # Research — 13 December 2026
 
-> Revision status: the first visual direction was rejected. See [revision plan](revision-plan.md) and [rendered colour/type study](revision-study.html) for the replacement direction.
+> Current direction: the user selected the actual Cyberpunk 2077 in-game menu. See [implemented direction](creative-direction.md) and `revision-evidence/cyberpunk-game-menu.jpg`. Earlier alternatives below remain historical research.
 
 ## Method and evidence
 

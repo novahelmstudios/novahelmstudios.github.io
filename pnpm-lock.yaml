@@ -15,9 +15,12 @@ importers:
 
   .:
     dependencies:
-      '@fontsource/inter':
-        specifier: ^5.2.6
-        version: 5.2.6
+      '@fontsource/play':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource/rajdhani':
+        specifier: ^5.3.1
+        version: 5.3.1
       next:
         specifier: 15.5.29
         version: 15.5.29(@types/node@20.19.1)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -125,8 +128,11 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@fontsource/inter@5.2.6':
-    resolution: {integrity: sha512-CZs9S1CrjD0jPwsNy9W6j0BhsmRSQrgwlTNkgQXTsAeDRM42LBRLo3eo9gCzfH4GvV7zpyf78Ozfl773826csw==}
+  '@fontsource/play@5.3.1':
+    resolution: {integrity: sha512-LixK2w+dyraDgGt43mCcSnqZR5WCvLfBwU9jCSbbC9NJWUVy4JGhobJvAO9PcZMCCloD1D67HLsNB2ojAwNCTA==}
+
+  '@fontsource/rajdhani@5.3.1':
+    resolution: {integrity: sha512-2rE8x/2ITnmSPlzmSC050mY7E3D/JYxKtNwKHj1BsMemLa7XpNnJEZz0Bf/KxYIIU2NOfuimKArutW3NePeHyw==}
 
   '@formatjs/fast-memoize@3.1.8':
     resolution: {integrity: sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==}
@@ -2209,7 +2215,9 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@fontsource/inter@5.2.6': {}
+  '@fontsource/play@5.3.1': {}
+
+  '@fontsource/rajdhani@5.3.1': {}
 
   '@formatjs/fast-memoize@3.1.8': {}
 

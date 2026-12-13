@@ -9,7 +9,7 @@ export const metadata = pageMeta(
 export default function Press() {
   return (
     <div className="page">
-      <SectionHeading index="PRESS" title="The facts. The essentials.">
+      <SectionHeading index="PRESS" title="Press resources">
         Public information for journalists, creators, and prospective
         collaborators.
       </SectionHeading>

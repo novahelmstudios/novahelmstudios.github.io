@@ -1,26 +1,23 @@
-# Testing report
+# Testing report — Cyberpunk menu implementation
 
-13 December 2026. Source branch: `feature/studio-website-redesign`.
+13 December 2026. Feature branch: `feature/studio-website-redesign`.
 
 | Check | Result |
 | --- | --- |
-| Production build | Passed on Next.js 15.5.29; static export, no runtime routes |
-| ESLint / TypeScript | Passed; no lint errors or warnings in final build |
-| Prettier | Passed |
-| Export integrity | 15 HTML files; 315 local references; zero errors; canonical domain and sitemap checked |
-| Responsive suite | 120 checks: ten pages × eleven specified resolutions plus 844×390 landscape; zero overflows, broken images, missing h1 or non-200 responses |
-| axe | 21 runs: ten pages at 390/1440px plus expanded mobile menu; zero detected WCAG A/AA violations |
-| Interaction suite | Nine groups passed: mobile toggle/Escape/focus, link close, browser history, active route, keyboard skip, legacy routes, removed-route 404, reduced motion, static content without JS |
-| Dependency audit | Zero advisories in final registry audit; original graph reported 77 advisory findings |
-| CI compatibility | pnpm 10.34.10 frozen lockfile-only validation passed; existing deployment workflow preserved |
-| Credential pattern scan | 35 source/config/public-text files; no private-key, AWS-access-key, or GitHub-token pattern matches; not a comprehensive security certification |
+| Production build | Passed; Next.js 15.5.29 static export, no runtime routes |
+| ESLint / TypeScript / formatting | Passed |
+| Export integrity | 15 HTML artifacts, 318 local references, zero errors; canonical domain, sitemap and CNAME verified |
+| Full responsive suite | 120 checks: ten pages × eleven requested sizes plus 844×390 landscape; no overflow, broken images, missing h1 or non-200 responses |
+| axe | 21 full-suite runs: ten pages at 390/1440px plus expanded menu; zero violations |
+| Interactions | Nine groups passed: mobile toggle/Escape/focus, link closing, browser history, active route, skip link, legacy routes, custom 404, reduced motion, static game content without JS |
+| Final targeted checks | Nine further page/viewport checks after font preloading/contact wrap refinement: home, flagship, contact at 320/390/1440px; no overflow or axe violations; Rajdhani computed family verified |
+| Dependency audit | Zero known advisories after font dependency change |
+| CI compatibility | pnpm 10.34.10 frozen lockfile-only validation passed |
 
-Machine-readable results: `browser-results.json`, `export-results.json`, `dependency-audit.json`, `final-visual-checks.json`. Browser script: `scripts/browser-checks.mjs`; static integrity script: `scripts/check-export.py`; performance script: `scripts/performance.mjs`.
+Evidence: browser-results.json, cyberpunk-final-checks.json, dependency-audit.json, export-results.json, and Lighthouse HTML/JSON. The full-suite screenshots are in ../screenshots/after-*.jpg. Final home/game/contact captures at 390/1440px were refreshed after the last font/layout refinement.
 
-Baseline: nine original routes captured at 1440×900 and 390×844 (18 files). The original dynamic portfolio route emitted Next async-params warnings. Initial production-build attempts were disrupted by the bundled Node binary's native-module signature restrictions and by overlapping dev/build output; there is no reliable original Lighthouse or successful original production-build baseline. The final source builds successfully using the standard Node runtime. This is an environment limitation, not evidence of an original deployment failure.
+Visual reference: actual [Cyberpunk 2077 main menu](https://interfaceingame.com/screenshots/cyberpunk-2077-main-menu/), captured in ../design/revision-evidence/cyberpunk-game-menu.jpg. Current appearance follows its red resting menu, cyan outlined selection, yellow branding, dark red panels, angular shapes and game typography. NovaHelm's content and logos remain its own. Reference screenshots are documentation, not public game artwork.
 
-Final screenshots: ten pages at desktop 1440px, tablet 768px, mobile 390px (30 files). Final hero compositing/preload changes received an additional six viewport/page checks without repeating unrelated pages. Visual review used the actual rendered pages, not just compilation. Revisions addressed technical label size, persistent rail, trailing-slash and legacy selection, title sizing/margins, image format, hero fetch discovery, and logo background blending.
+The original site was captured on nine routes at desktop/mobile before the first redesign. Its build baseline was inconclusive due to local runtime/native-module restrictions and overlapping dev/build output; no original production performance score is claimed. It emitted warnings for synchronous dynamic params. The obsolete dynamic portfolio route is removed, with the useful flagship URL preserved.
 
-External links: itch.io game page and studio profile opened successfully; YouTube resolved but returned limited extractable channel information; Instagram could not be independently fetched. Instagram retains the previously published repository URL. No email was sent, no mailbox delivery test performed, and no Steam URL invented. Sources and access limitations are in `../design/research.md`.
-
-Limitations: Edge/Chromium automation only; no physical iOS/Android device or screen reader. Axe does not establish full WCAG conformance. Real-user INP not measured. No approved game video/screenshots or verified Steam URL were available to test. Live GitHub Actions and remote publication were not run. The final artifact is ready for code/content review, not a claim of completed production deployment.
+Limitations: browser automation used Edge/Chromium, not physical iOS/Android devices or screen readers. Axe is not complete WCAG certification. Live GitHub Actions and remote deployment were not run. A verified Steam URL, approved gameplay media and trailer remain unavailable; functional itch.io links and public title artwork are used instead. YouTube resolved with limited content extraction; Instagram's existing official URL could not be independently fetched. No email was sent to test mailbox delivery.

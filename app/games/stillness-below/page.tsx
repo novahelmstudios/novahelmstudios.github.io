@@ -9,14 +9,7 @@ export const metadata = pageMeta(
 export default function Game() {
   return (
     <>
-      <link
-        rel="preload"
-        as="image"
-        href="/interface-art.svg"
-        fetchPriority="high"
-      />
       <section className="game-hero">
-        <div className="hero-art" aria-hidden="true" />
         <Link className="eyebrow back-link" href="/games/">
           ← ALL GAMES
         </Link>
@@ -43,9 +36,6 @@ export default function Game() {
           </p>
           <StoreLink />
         </div>
-        <span className="art-caption">
-          ABSTRACT INTERFACE ART · NOT GAMEPLAY
-        </span>
       </section>
       <div className="page game-body">
         <section className="editorial">

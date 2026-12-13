@@ -1,14 +1,14 @@
-# Performance audit
+# Performance audit — implemented Cyberpunk menu theme
 
-Measured 13 December 2026 with Lighthouse 13.8 in headless Microsoft Edge, production `out/` served from loopback. Mobile emulation 412×823, simulated 150ms RTT, 1638.4 Kbps, and 4× CPU slowdown. Final order: flagship then home. Full HTML and settings/metrics JSON are in `lighthouse/`.
+13 December 2026. Lighthouse 13.8, headless Microsoft Edge, production export served on loopback. Mobile emulation 412×823, simulated 150ms RTT / 1638.4 Kbps / 4× CPU slowdown. The browser suite was stopped before the final performance run.
 
 | Page | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Home | 100 | 100 | 100 | 100 | 1.05s | 0.0016 | 17ms |
-| Stillness Below | 100 | 100 | 100 | 100 | 1.05s | 0.0004 | 14ms |
+| Home | 99 | 100 | 100 | 100 | 2.18s | 0.0000 | 17ms |
+| Stillness Below | 99 | 100 | 100 | 100 | 2.18s | 0.0000 | 18ms |
 
-Earlier homepage measurements scored 74 with ~1.2–1.5s TBT and a long unattributed browser task. The unoptimized flagship scored 96–97 with 2.7–2.8s LCP. Improvements: crop source title's empty margins, deliver 480/840 WebP variants (25/68KB instead of the 113KB PNG master), high-priority title delivery, preload the CSS hero image, and retain explicit image dimensions. The final runs were performed without the full browser suite running simultaneously. Results varied between passes; the final scores are controlled lab observations, not guaranteed production scores or proof that the unattributed task can never recur.
+Rajdhani 500/600/700 and Play 400 are Latin WOFF2 files delivered through next/font/local with automatic preloading. Unused Inter was removed. The title uses responsive 480/840 WebP assets; the social card uses a PNG rendered with the actual fonts and official logos. No remote fonts, runtime animation library, third-party embed, or video payload is loaded. Static linework/scanlines replace the corridor image. Next reports ~106KB compressed first-load JS, including ~103KB shared framework code.
 
-Next reports ~106KB compressed first-load JS per page, shared framework ~103KB, page component ~0.18KB. No runtime motion library, tracking, external fonts, video payload, or third-party embed. Inter loads only Latin 400/500/700 locally. Original abstract hero SVG is lightweight and never presented as gameplay. Source PNG remains available only for approved media download.
+The first measurement of this theme scored 86 on the flagship (494ms TBT) and 99 on home. After font delivery was moved to preloaded local fonts, both final runs scored 99 with ~17ms TBT. This is a controlled observation, not proof of causation or a guarantee against browser/host variation. Full reports and settings are retained in lighthouse/.
 
-Lighthouse TBT is a lab diagnostic, not INP. Real-user INP, real mobile hardware, cross-continent network behavior, GitHub CDN compression/cache policy, and production Core Web Vitals were not measured. Re-test after deployment and especially after adding official high-resolution art or a trailer. No analytics were added to collect field data.
+These are lab results. TBT is not real-user INP. No real-device performance, deployed CDN behavior, production Core Web Vitals, or field INP was measured. Re-test after adding approved gameplay art or a trailer. No tracking was added.

@@ -1,6 +1,6 @@
 {
   "url": "http://127.0.0.1:3001/games/stillness-below/",
-  "fetchTime": "2026-12-13T11:06:18.763Z",
+  "fetchTime": "2026-12-13T14:00:01.771Z",
   "settings": {
     "output": "html",
     "maxWaitForFcp": 30000,
@@ -58,30 +58,30 @@
     "skipAudits": null
   },
   "categories": {
-    "performance": 1,
+    "performance": 0.99,
     "accessibility": 1,
     "best-practices": 1,
     "seo": 1
   },
   "metrics": {
     "largest-contentful-paint": {
-      "value": 1052.62,
-      "display": "1.1 s"
+      "value": 2178.5642,
+      "display": "2.2 s"
     },
     "cumulative-layout-shift": {
-      "value": 0.0003756617566083064,
+      "value": 0,
       "display": "0"
     },
     "total-blocking-time": {
-      "value": 14.000000000000227,
-      "display": "10 ms"
+      "value": 17.5,
+      "display": "20 ms"
     },
     "first-contentful-paint": {
-      "value": 902.6199999999999,
+      "value": 903.5642,
       "display": "0.9 s"
     },
     "speed-index": {
-      "value": 902.6199999999999,
+      "value": 903.5642,
       "display": "0.9 s"
     }
   }

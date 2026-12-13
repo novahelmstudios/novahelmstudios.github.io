@@ -8,7 +8,7 @@ export const metadata = pageMeta(
 export default function Contact() {
   return (
     <div className="page">
-      <SectionHeading index="05" title="Start a conversation">
+      <SectionHeading index="05" title="Contact">
         Business inquiries, press, collaboration, or a question about our games.
         We’d like to hear from you.
       </SectionHeading>
@@ -26,7 +26,7 @@ export default function Contact() {
       <section className="editorial">
         <p className="eyebrow">ELSEWHERE</p>
         <div>
-          <h2>Follow the process.</h2>
+          <h2>Official channels</h2>
           <div className="social-list">
             {site.socials.map((s) => (
               <a key={s.label} href={s.url}>

@@ -1,6 +1,6 @@
 {
   "url": "http://127.0.0.1:3001/",
-  "fetchTime": "2026-12-13T11:06:26.691Z",
+  "fetchTime": "2026-12-13T14:00:10.040Z",
   "settings": {
     "output": "html",
     "maxWaitForFcp": 30000,
@@ -58,30 +58,30 @@
     "skipAudits": null
   },
   "categories": {
-    "performance": 1,
+    "performance": 0.99,
     "accessibility": 1,
     "best-practices": 1,
     "seo": 1
   },
   "metrics": {
     "largest-contentful-paint": {
-      "value": 1051.7912,
-      "display": "1.1 s"
+      "value": 2177.4719,
+      "display": "2.2 s"
     },
     "cumulative-layout-shift": {
-      "value": 0.001589225321901546,
-      "display": "0.002"
+      "value": 0,
+      "display": "0"
     },
     "total-blocking-time": {
       "value": 17,
       "display": "20 ms"
     },
     "first-contentful-paint": {
-      "value": 901.7911999999999,
+      "value": 902.4719,
       "display": "0.9 s"
     },
     "speed-index": {
-      "value": 901.7911999999999,
+      "value": 902.4719,
       "display": "0.9 s"
     }
   }

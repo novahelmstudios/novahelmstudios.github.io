@@ -30,7 +30,10 @@ try {
         ],
       },
     );
-    await writeFile(`docs/engineering/lighthouse/${slug}.html`, report);
+    await writeFile(
+      `docs/engineering/lighthouse/${slug}.html`,
+      report.replace(/[ \t]+$/gm, ""),
+    );
     const summary = {
       url: lhr.finalDisplayedUrl,
       fetchTime: lhr.fetchTime,

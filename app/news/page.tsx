@@ -8,7 +8,7 @@ export const metadata = pageMeta(
 export default function News() {
   return (
     <div className="page">
-      <SectionHeading index="UPDATES" title="Work in progress">
+      <SectionHeading index="UPDATES" title="Development updates">
         Follow Stillness Below as it takes shape.
       </SectionHeading>
       {news.length ? (

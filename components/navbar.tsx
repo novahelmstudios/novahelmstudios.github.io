@@ -29,11 +29,9 @@ export default function Navbar() {
         <Link className="brand" href="/" aria-label="NovaHelm Studios home">
           <img src="/logo.svg" alt="NovaHelm Studios" width="178" height="52" />
         </Link>
-        <span className="header-note">
-          INDEPENDENT WORLDS. LASTING IMPRESSIONS.
-        </span>
+        <span className="header-note">INDEPENDENT GAME DEVELOPMENT</span>
         <Link className="header-contact" href="/contact/">
-          LET’S TALK <span aria-hidden="true">↗</span>
+          CONTACT <span aria-hidden="true">›</span>
         </Link>
         <button
           id="menu-toggle"
@@ -47,7 +45,7 @@ export default function Navbar() {
       </header>
       <aside className={`sidebar ${open ? "is-open" : ""}`}>
         <div className="rail-label">
-          EXPLORE NOVAHELM <span aria-hidden="true">⌁</span>
+          MAIN MENU <span aria-hidden="true">⌁</span>
         </div>
         <nav id="primary-navigation" aria-label="Primary">
           {navigation.map((item, i) => {
@@ -63,7 +61,7 @@ export default function Navbar() {
                 <span className="nav-index">0{i + 1}</span>
                 <span>{item.name}</span>
                 <span className="nav-arrow" aria-hidden="true">
-                  ↗
+                  ›
                 </span>
               </Link>
             );
@@ -74,7 +72,7 @@ export default function Navbar() {
             <i /> INDEPENDENT GAME STUDIO
           </span>
           <Link href="/press/">
-            PRESS RESOURCES <span aria-hidden="true">↗</span>
+            PRESS RESOURCES <span aria-hidden="true">›</span>
           </Link>
         </div>
       </aside>

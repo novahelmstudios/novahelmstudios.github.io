@@ -1,6 +1,6 @@
 # NovaHelm Studios
 
-Official studio website, built with Next.js 15, React 19, TypeScript and locally hosted Inter. Static export for **https://novahelmstudios.com/** on GitHub Pages.
+Official studio website, built with Next.js 15, React 19, TypeScript and locally hosted Rajdhani and Play. Static export for **https://novahelmstudios.com/** on GitHub Pages.
 
 ```sh
 pnpm install --frozen-lockfile

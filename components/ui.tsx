@@ -12,10 +12,7 @@ export function SectionHeading({
   return (
     <header className="section-heading">
       <p className="eyebrow">{index} / NOVAHELM STUDIOS</p>
-      <h1>
-        {title}
-        <span className="accent">.</span>
-      </h1>
+      <h1>{title}</h1>
       {children && <p className="lead">{children}</p>}
     </header>
   );

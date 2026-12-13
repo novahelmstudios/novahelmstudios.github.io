@@ -9,7 +9,7 @@ export const metadata = pageMeta(
 export default function Media() {
   return (
     <div className="page">
-      <SectionHeading index="04" title="From the studio">
+      <SectionHeading index="04" title="Media">
         Official public artwork and identity. A closer look at the worlds we’re
         building.
       </SectionHeading>

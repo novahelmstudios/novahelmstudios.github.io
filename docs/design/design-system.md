@@ -1,11 +1,22 @@
-# Design system
+# Implemented Cyberpunk menu design system
 
-> Revision status: the first visual direction was rejected. See [revision plan](revision-plan.md) and [rendered colour/type study](revision-study.html) for the replacement direction.
+Tokens in `app/globals.css`:
 
-Tokens live in `app/globals.css`: background #090d0e, surface #111918, text #edf1e9, secondary #a4b2ab, accent #8ce4cc, border #2c3b36. Accent is reserved for selection, primary actions, and short labels. Meaningful text uses text/secondary tokens; borders are decorative.
+| Role | Value |
+| --- | --- |
+| Canvas | #0B0B13 |
+| Panel | #1A101A |
+| Primary text | #F3DFE6 |
+| Secondary text | #C89CA9 |
+| Menu / frame red | #FF6068 |
+| Selection / focus cyan | #69EDF2 |
+| Branding / status yellow | #FCEE0A |
+| Decorative divider | #6C293A |
 
-Inter is hosted locally through the existing @fontsource package (SIL Open Font License; license retained in package). We selected its readable forms over more ornamental Oxanium / Chakra Petch treatments. Impact/system condensed is reserved for the homepage game title; Courier New/system monospace for short labels. No remote font requests. Display headings use tight tracking, bodies use 1.75 line height. Supporting text is at least 10px, except nonessential narrow-screen artwork captions at 9px.
+Rajdhani Latin 500/600/700 is hosted locally from @fontsource/rajdhani using next/font/local preloading. Play Latin 400 supplies longer reading text. Both licenses are SIL OFL and notices are distributed under public/fonts/. Inter, Impact headings and Courier-style HUD copy are no longer used. Typography uses normal tracking, uppercase menu headings, and normal-case reading text.
 
-Desktop shell: 100px header, 242px rail, fluid content padding. Breakpoints 1200/900/760/360 plus ultrawide adjustments. Mobile controls and primary links have at least 44px hit areas. Secondary footer links are spaced and have 32px hit areas.
+Menu links: red at rest; cyan border and text with a clipped corner for active/hover/focus. Selected ordinal is a small framed index. Actions use cyan or red outline panels. NovaHelm's actual SVG logo is recoloured yellow through CSS. Official game title artwork is retained.
 
-Primary actions have a clipped corner, not pill shapes. Selection uses fill plus arrow plus aria-current. Transform/opacity and short color transitions only. Reduced-motion disables transitions and smooth scrolling. No autoplay sound or video.
+Desktop: 142px header, 338px rail; responsive adjustments at 1200/1000/760/360px and ultrawide sizes. Mobile disclosure retains real page links, Escape handling and focus restoration. Controls have >=44px hit height. Small supporting labels are 11–14px; body reading is 15–18px.
+
+Static gradient/line patterns and low-opacity scanlines provide the menu atmosphere. They do not animate. Reduced-motion disables transitions and smooth scrolling. No custom cursor, chromatic flicker, autoplay sound or loading sequence.

@@ -10,4 +10,4 @@ The cloned repository contained generic dragons, a sword, studio logos and frame
 | Trailer | Official published URL and verified title/date; poster 1280×720 | YouTube or approved public source with captions | Click-to-load, no autoplay, no mobile background download |
 | Press archive | Approved logos, facts, screenshots and usage terms | Versioned ZIP | Show real size/version; never fabricate archive links |
 
-Until these are supplied the site remains functional with original lightweight SVG interface artwork, labelled not gameplay, and the verified itch.io project link. No Steam App ID was verified; `lib/site.ts` is the single source for the store action. Platform announcements require verification before changing “To be announced”.
+Until these are supplied the site remains functional with the selected Cyberpunk-style menu panels, the official title artwork, and the verified itch.io project link. The earlier corridor SVG is no longer used. No Steam App ID was verified; `lib/site.ts` is the single source for the store action. Platform announcements require verification before changing “To be announced”.

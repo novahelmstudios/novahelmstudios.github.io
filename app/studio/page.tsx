@@ -9,7 +9,7 @@ export const metadata = pageMeta(
 export default function Studio() {
   return (
     <div className="page">
-      <SectionHeading index="03" title="A small studio. A world of intent.">
+      <SectionHeading index="03" title="Studio">
         NovaHelm Studios is an independent game development studio based in
         Pakistan. We make immersive, atmospheric games built around stories
         worth exploring.
@@ -22,7 +22,7 @@ export default function Studio() {
           <span>HELM</span>
           <span className="accent">_</span>
         </span>
-        <span className="eyebrow">IDEAS BECOME PLACES.</span>
+        <span className="eyebrow">NOVAHELM STUDIOS</span>
       </div>
       <section className="editorial">
         <p className="eyebrow">OUR APPROACH</p>
@@ -45,7 +45,7 @@ export default function Studio() {
         </div>
       </section>
       <section className="contact-strip">
-        <h2>Let’s make a connection.</h2>
+        <h2>Contact</h2>
         <Link href="/contact/" className="button">
           CONTACT THE STUDIO ↗
         </Link>

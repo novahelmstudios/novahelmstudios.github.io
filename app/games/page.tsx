@@ -8,7 +8,7 @@ export const metadata = pageMeta(
 export default function Games() {
   return (
     <div className="page">
-      <SectionHeading index="02" title="Worlds in the making">
+      <SectionHeading index="02" title="Our games">
         Independent development. A singular focus on atmosphere, story, and the
         experience of being there.
       </SectionHeading>

@@ -1,17 +1,9 @@
-# NovaHelm Interface
+# Cyberpunk 2077 game-menu direction — implemented
 
-> Revision status: the first visual direction was rejected. See [revision plan](revision-plan.md) and [rendered colour/type study](revision-study.html) for the replacement direction.
+The user explicitly selected the actual Cyberpunk 2077 in-game menu after rejecting both the mint theme and the graphite/ivory proposal. Those previous directions are superseded.
 
-Three directions were compared:
+Reference: https://interfaceingame.com/screenshots/cyberpunk-2077-main-menu/ . A browser capture is saved as `revision-evidence/cyberpunk-game-menu.jpg`. It shows coral-red menu entries, cyan outlined selection, yellow branding, translucent red panels and fine background structure. This is the in-game menu reference, not the yellow marketing website.
 
-| Direction | Identity | Usability | Cost / maintainability |
-| --- | --- | --- | --- |
-| Tactical cyberpunk | Strong but risks derivative red/yellow HUD clutter | Dense and harder on mobile | Many states, greater motion burden |
-| Minimal industrial cinema | Quiet and credible | Excellent reading order | Simple, but less distinctive without strong game media |
-| Hybrid futuristic game menu — selected | Persistent numbered rail, angular selection, editorial typography, cinematic space | Real routes; familiar links; simplified mobile disclosure | CSS and one small interactive navigation component |
+The implementation follows that menu language throughout the shared shell and page components: red menu navigation, cyan clipped selection and action frames, yellow NovaHelm logo, red dividers, angular corners, dark translucent panels, Rajdhani UI typography, Play reading text, and restrained static scanlines/background linework. No flicker, audio, boot gate or forced fullscreen.
 
-Mint teal is the dominant accent; red is confined to abstract environment art. Existing logo is preserved. The studio stays genre independent; the flagship page has a darker environment.
-
-Hero artwork is original vector interface illustration, explicitly labelled as not gameplay. It is a fallback until approved game art is supplied. No generated or third-party gameplay images are used. No entrance screen, fake terminal, or invented statistics.
-
-Visual pass 1 established hierarchy and mobile composition. Pass 2 increased supporting labels, fixed active routes with trailing slashes, and made the desktop rail persistent. Further fixes and final measurements are recorded in engineering/testing-report.md.
+NovaHelm logos, Stillness Below title artwork, content and real links remain the site's identity. The game's screenshot is research evidence only; it is not used as the website background. The corridor illustration and generic studio slogan have been removed from visible pages. Location branding remains removed.

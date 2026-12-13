@@ -1,11 +1,40 @@
 import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
 import { site } from "@/lib/site";
-import "@fontsource/inter/latin-400.css";
-import "@fontsource/inter/latin-500.css";
-import "@fontsource/inter/latin-700.css";
 import "./globals.css";
+const rajdhani = localFont({
+  src: [
+    {
+      path: "../node_modules/@fontsource/rajdhani/files/rajdhani-latin-500-normal.woff2",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "../node_modules/@fontsource/rajdhani/files/rajdhani-latin-600-normal.woff2",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "../node_modules/@fontsource/rajdhani/files/rajdhani-latin-700-normal.woff2",
+      weight: "700",
+      style: "normal",
+    },
+  ],
+  variable: "--font-rajdhani",
+  display: "swap",
+  adjustFontFallback: false,
+});
+const play = localFont({
+  src: "../node_modules/@fontsource/play/files/play-latin-400-normal.woff2",
+  weight: "400",
+  style: "normal",
+  variable: "--font-play",
+  display: "swap",
+  adjustFontFallback: false,
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.name, template: "%s — NovaHelm Studios" },
@@ -21,14 +50,14 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
 };
-export const viewport: Viewport = { themeColor: "#090d0e" };
+export const viewport: Viewport = { themeColor: "#0b0b13" };
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${rajdhani.variable} ${play.variable}`}>
       <body>
         <a className="skip-link" href="#main-content">
           Skip to content
