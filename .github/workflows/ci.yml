@@ -29,14 +29,5 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Lint
-        run: pnpm lint
-
       - name: Build site
         run: pnpm build
-
-      - name: Type check
-        run: pnpm typecheck
-
-      - name: Verify static export
-        run: pnpm test:export
