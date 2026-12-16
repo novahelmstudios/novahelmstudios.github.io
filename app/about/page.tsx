@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/site';
 export default function About() {
     return (
         <section className="min-h-[calc(100vh-7rem)] px-6 py-20 flex items-center">
@@ -17,7 +18,7 @@ export default function About() {
                         <p className="mt-6 text-base leading-8 text-gray-300 sm:text-lg">
                             We share the process as we go, from gameplay mechanics and world-building to behind-the-scenes updates.
                             If you want to follow along or reach out, email us at
-                            <a href="mailto:novahelmstudios@gmail.com" className="ml-1 bg-gradient-to-r from-emerald-400 to-orange-400 text-transparent bg-clip-text underline-offset-4 hover:underline focus-visible:underline">novahelmstudios@gmail.com</a>.
+                            <a href="mailto:contact@novahelmstudios.com" className="ml-1 bg-gradient-to-r from-emerald-400 to-orange-400 text-transparent bg-clip-text underline-offset-4 hover:underline focus-visible:underline">contact@novahelmstudios.com</a>.
                         </p>
                     </div>
 
@@ -36,3 +37,5 @@ export default function About() {
         </section>
     );
 }
+
+export const metadata = pageMetadata("About NovaHelm", "Learn about NovaHelm Studios, an independent game studio developing atmospheric games and narrative-driven experiences.", "/about");

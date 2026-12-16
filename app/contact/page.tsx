@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/site';
 export default function ContactPage() {
     return (
         <section className="min-h-[calc(100vh-7rem)] px-4 py-16 sm:px-6 sm:py-20 lg:py-24">
@@ -21,11 +22,11 @@ export default function ContactPage() {
 
                         <div className="flex justify-center sm:justify-end">
                             <a
-                                href="mailto:novahelmstudios@gmail.com"
-                                className="group inline-flex w-full items-center justify-center rounded-2xl bg-gradient-to-r from-emerald-500 via-emerald-400 to-emerald-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.03] hover:shadow-emerald-500/30 focus-visible:-translate-y-1 focus-visible:scale-[1.03] focus-visible:shadow-emerald-500/30 active:translate-y-0 active:scale-[0.98] sm:w-auto"
+                                href="mailto:contact@novahelmstudios.com"
+                                className="group inline-flex w-full items-center justify-center rounded-2xl bg-gradient-to-r from-emerald-500 via-emerald-400 to-emerald-600 px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.03] hover:shadow-emerald-500/30 focus-visible:-translate-y-1 focus-visible:scale-[1.03] focus-visible:shadow-emerald-500/30 active:translate-y-0 active:scale-[0.98] sm:w-auto"
                             >
                                 <span className="transition-transform duration-300 group-hover:translate-x-0.5 group-focus-visible:translate-x-0.5">
-                                    Email Us
+                                    contact@novahelmstudios.com
                                 </span>
                             </a>
                         </div>
@@ -36,7 +37,4 @@ export default function ContactPage() {
     );
 }
 
-export const metadata = {
-    title: 'Contact — NovaHelm Studios',
-    description: 'Contact NovaHelm Studios for inquiries, collaborations, or support. We are currently under development.',
-};
+export const metadata = pageMetadata("Contact", "Contact NovaHelm Studios at contact@novahelmstudios.com for game inquiries, press, collaborations and project questions.", "/contact");

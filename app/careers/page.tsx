@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/site';
 export default function Careers() {
     return (
         <section className="min-h-[calc(100vh-7rem)] px-6 py-20 text-gray-300 flex items-center">
@@ -34,7 +35,7 @@ export default function Careers() {
                 <div className="mt-8 rounded-3xl border border-white/10 bg-black/25 p-8 backdrop-blur-xl text-lg leading-8">
                     <p>
                         To apply, email your GitHub, past work, or a short write-up to
-                        <a href="mailto:novahelmstudios@gmail.com" className="ml-1 bg-gradient-to-r from-emerald-400 to-orange-400 text-transparent bg-clip-text underline-offset-4 hover:underline focus-visible:underline">novahelmstudios@gmail.com</a>.
+                        <a href="mailto:contact@novahelmstudios.com" className="ml-1 bg-gradient-to-r from-emerald-400 to-orange-400 text-transparent bg-clip-text underline-offset-4 hover:underline focus-visible:underline">contact@novahelmstudios.com</a>.
                     </p>
                     <p className="mt-4">No resumes needed if you’re reaching out for future internship opportunities — just show us what you’ve built.</p>
                 </div>
@@ -42,3 +43,5 @@ export default function Careers() {
         </section>
     );
 }
+
+export const metadata = pageMetadata("Careers", "NovaHelm Studios has no open positions at present. Find current hiring information and contact details for future opportunities.", "/careers");

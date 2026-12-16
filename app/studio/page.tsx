@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/site';
 export default function Studio() {
     return (
         <section className="min-h-[calc(100vh-7rem)] px-6 py-20 flex items-center">
@@ -34,3 +35,5 @@ export default function Studio() {
         </section>
     );
 }
+
+export const metadata = pageMetadata("Our studio", "Explore NovaHelm Studios\u2019 Unreal Engine workflow, gameplay systems and approach to developing independent games.", "/studio");

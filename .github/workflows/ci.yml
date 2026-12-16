@@ -29,5 +29,14 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Lint
+        run: pnpm lint
+
       - name: Build site
         run: pnpm build
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Verify exported SEO
+        run: pnpm test:seo

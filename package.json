@@ -5,15 +5,18 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "export": "next export",
-    "start": "next start",
-    "lint": "next lint"
+    "start": "python3 scripts/serve.py",
+    "lint": "eslint app components lib",
+    "preview": "python3 scripts/serve.py",
+    "typecheck": "tsc --noEmit",
+    "test:seo": "python3 scripts/check-seo.py",
+    "assets": "node scripts/generate-social.mjs",
+    "test:browser": "node scripts/check-browser.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.2.6",
-    "framer-motion": "^12.19.1",
     "lucide-react": "^0.514.0",
-    "next": "15.3.3",
+    "next": "15.5.29",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-icons": "^5.5.0"
@@ -24,6 +27,25 @@
     "@types/react": "^19.1.7",
     "@types/react-dom": "^19.1.6",
     "tailwindcss": "^4.1.8",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "sharp": "^0.35.5",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "15.5.29",
+    "@eslint/eslintrc": "^3.3.1",
+    "playwright": "^1.58.0",
+    "@axe-core/playwright": "^4.11.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss": "^8.5.23",
+      "nanoid": "^3.3.18",
+      "tar": "^8.0.2",
+      "source-map-js": "^1.2.2",
+      "semver@>=7": "^7.8.6"
+    },
+    "onlyBuiltDependencies": [
+      "sharp",
+      "@tailwindcss/oxide"
+    ]
   }
 }

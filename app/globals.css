@@ -1,9 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
 @import "tailwindcss";
 
 :root {
-    --background: #ffffff;
-    --foreground: #171717;
+    --background: #101614;
+    --foreground: #f2f5f3;
 }
 
 html {
@@ -20,9 +19,9 @@ html {
 body {
     background: var(--background);
     color: var(--foreground);
-    font-family: "Inter", sans-serif;
+    font-family: var(--font-inter), Arial, sans-serif;
 
-    background-image: url('../public/bg.png');
+    background-image: linear-gradient(#10161455, #10161455), url('../public/bg.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -90,3 +89,5 @@ button {
         transition-duration: 0.01ms !important;
     }
 }
+
+main { overflow-wrap: anywhere; }

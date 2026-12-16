@@ -1,4 +1,4 @@
-name: Preview Deploy
+name: Preview Artifact
 
 on:
   pull_request:
@@ -27,6 +27,8 @@ jobs:
 
       - name: Build static export
         run: pnpm build
+        env:
+          SITE_ENV: preview
 
       - name: Upload preview artifact
         uses: actions/upload-artifact@v4
